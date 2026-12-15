@@ -2,6 +2,11 @@
   "appId": "ca.kazo.webamp",
   "versions": [
     {
+      "version": "1.1.7-beta.1",
+      "path": "1.1.7-beta.1/ca.kazo.webamp-1.1.7-beta.1.kazoapp",
+      "sha256": "c54866ba7252ca0f830b9f13e57526ebad7e200d9e20a5060bbab55ee4456eb2"
+    },
+    {
       "version": "1.1.6",
       "path": "1.1.6/ca.kazo.webamp-1.1.6.kazoapp",
       "sha256": "d6f5e6f72738a7fa2af7e59cf05b0e13fddde20629f18ee9828862435eebba0b"
